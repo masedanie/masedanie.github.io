@@ -29,7 +29,7 @@ a{color:inherit}
 .hero>*{position:relative}
 .logos{display:flex;justify-content:space-between;align-items:center;max-width:560px;margin:0 auto 10px;padding:0 6px}
 .logos img{width:64px;height:64px;object-fit:contain}
-.logos .c{background:#fff;border-radius:50%;padding:4px}
+.logos .c{background:#fff;border-radius:50%;padding:6px;box-shadow:0 0 0 3px #C9A227}
 .hero .k{color:#BFD3F7}
 .hero h1{font-size:clamp(3rem,13vw,5.6rem);line-height:1;margin:10px 0 6px}
 .hero h1 span{color:#7FB0FF}
@@ -82,7 +82,7 @@ footer b{color:#fff}
 
 <header class="hero">
   <div class="wrap">
-    <div class="logos"><img class="c" src="img/church.png" alt="Church logo"><img src="img/youth.png" alt="Youth logo"></div>
+    <div class="logos"><img class="c" src="img/church.png" alt="Church logo"><img class="c" src="img/youth.png" alt="Youth logo"></div>
     <div class="k">Musama Youth Fellowship · Accra East Circuit<br>presents</div>
     <h1 class="serif">Ma’seda <span>Nie</span></h1><div class="k" style="color:#C9A227;font-size:1.1rem;letter-spacing:.5em">2026</div>
     <div class="rule"></div>
@@ -210,7 +210,7 @@ async function makePass(name) {
   x.strokeStyle = GOLD; x.lineWidth = 10; x.strokeRect(50, 50, 980, 1820); x.lineWidth = 3; x.strokeRect(72, 72, 936, 1776);
   // logos
   x.save(); x.fillStyle = '#fff'; x.beginPath(); x.arc(220, 230, 95, 0, Math.PI * 2); x.fill(); x.clip(); x.drawImage(church, 135, 145, 170, 170); x.restore();
-  x.drawImage(youth, 775, 140, 180, 180);
+  x.save(); x.fillStyle = '#fff'; x.beginPath(); x.arc(860, 230, 95, 0, Math.PI * 2); x.fill(); x.clip(); x.drawImage(youth, 782, 152, 156, 156); x.restore();
   x.textAlign = 'center'; x.fillStyle = SKY; x.font = '800 30px Inter'; spaced(x, 'MUSAMA YOUTH FELLOWSHIP', 540, 400, 8); x.fillStyle = GOLD; x.font = '800 24px Inter'; spaced(x, 'ACCRA EAST CIRCUIT', 540, 445, 8);
   titleLine(x, 600, 170);
   x.fillStyle = GOLD; x.font = '800 34px Inter'; spaced(x, '2026', 540, 668, 22); x.fillRect(390, 700, 300, 8);
