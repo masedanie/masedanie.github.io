@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ma'seda Nie 2026 · Youth Thanksgiving</title>
-<meta name="description" content="Ma'seda Nie – Musama Youth Fellowship Thanksgiving. Saturday 26 December 2026. Red carpet 4:00 PM, service 5:30 PM.">
+<meta name="description" content="Ma'seda Nie – Musama Youth Fellowship Thanksgiving. Saturday 26 December 2026. Ma’seda Memories (red carpet photos) 1:30 PM, service 3:30 PM.">
 <meta property="og:title" content="Ma'seda Nie 2026 · Youth Thanksgiving">
-<meta property="og:description" content="Sat 26 Dec 2026 · Red carpet 4 PM · Service 5:30 PM · MDCC Nuagua Church Premises. Get your free Red Carpet Pass!">
+<meta property="og:description" content="Sat 26 Dec 2026 · Ma’seda Memories 1:30 PM · Service 3:30 PM · MDCC Nuagua Church Premises. Get your free Red Carpet Pass!">
 <meta property="og:image" content="https://masedanie.github.io/img/og.jpg">
 <meta property="og:url" content="https://masedanie.github.io/">
 <meta property="og:type" content="website">
@@ -89,8 +89,8 @@ footer b{color:#fff}
     <p class="sub">Youth Thanksgiving Service</p>
     <div class="when">
       <span class="pill">📅 Sat, 26 Dec 2026</span>
-      <span class="pill">🔴 Red carpet 4:00 PM</span>
-      <span class="pill">🙏🏾 Service 5:30 PM</span>
+      <span class="pill">📸 Ma’seda Memories 1:30 PM</span>
+      <span class="pill">🙏🏾 Service 3:30 PM</span>
       <span class="pill">📍 MDCC Nuagua Church Premises</span>
     </div>
   </div>
@@ -113,9 +113,10 @@ footer b{color:#fff}
     <p>Check this page for the latest news. On the day, the live stream link appears here.</p>
     <div class="card" style="border-color:#F3D2D2;background:#FFF7F7">
       <h3>🔴 Watch live</h3>
-      <p id="liveText" style="margin-bottom:0">The live stream link will be posted here on Saturday, 26 December, from 4:00 PM.</p>
+      <p id="liveText" style="margin-bottom:0">The live stream link will be posted here on Saturday, 26 December, from 3:30 PM.</p>
     </div>
     <ul class="prog" style="margin-top:14px" id="updates">
+      <li><b>11 Dec</b><div><b>New time!</b> Ma’seda Memories (red carpet photos) now starts at 1:30 PM and the service at 3:30 PM.</div></li>
       <li><b>5 Dec</b><div>Red Carpet Passes are open. Get yours below and share it on your status!</div></li>
     </ul>
   </section>
@@ -144,18 +145,18 @@ footer b{color:#fff}
     <h2 class="serif">Programme</h2>
     <p>Saturday, 26 December 2026 · MDCC Nuagua Church Premises</p>
     <ul class="prog">
-      <li class="hi"><b>4:00</b><div>Red Carpet &amp; Photos<small>Guests arrive · dress code: blue, white or a touch of gold</small></div></li>
-      <li><b>5:30</b><div>Opening Prayer</div></li>
-      <li><b>5:35</b><div>Praise &amp; Worship</div></li>
-      <li><b>5:55</b><div>Welcome &amp; Scripture Reading<small>Psalm 107 : 1 – 9</small></div></li>
-      <li><b>6:05</b><div>Choreography</div></li>
-      <li class="hi"><b>6:15</b><div>Thanksgiving Ministrations · Part 1<small>Songs of praise from our youth</small></div></li>
-      <li><b>6:40</b><div>Ma’seda Moments<small>Testimonies</small></div></li>
-      <li><b>6:50</b><div>The Word</div></li>
-      <li><b>7:20</b><div>Thanksgiving Offering</div></li>
-      <li class="hi"><b>7:35</b><div>Thanksgiving Ministrations · Part 2<small>Songs of worship from our youth</small></div></li>
-      <li><b>7:50</b><div>Appreciation · Vote of Thanks</div></li>
-      <li><b>7:57</b><div>Closing Prayer &amp; Benediction</div></li>
+      <li class="hi"><b>1:30</b><div>Ma’seda Memories<small>Red carpet photos · guests arrive · be seated by 3:15 · dress code: blue, white or a touch of gold</small></div></li>
+      <li><b>3:30</b><div>Opening Prayer</div></li>
+      <li><b>3:35</b><div>Praise &amp; Worship</div></li>
+      <li><b>3:55</b><div>Welcome &amp; Scripture Reading<small>Psalm 107 : 1 – 9</small></div></li>
+      <li><b>4:05</b><div>Choreography</div></li>
+      <li class="hi"><b>4:15</b><div>Thanksgiving Ministrations · Part 1<small>Songs of praise from our youth</small></div></li>
+      <li><b>4:40</b><div>Ma’seda Moments<small>Testimonies</small></div></li>
+      <li><b>4:50</b><div>The Word</div></li>
+      <li><b>5:20</b><div>Thanksgiving Offering</div></li>
+      <li class="hi"><b>5:35</b><div>Thanksgiving Ministrations · Part 2<small>Songs of worship from our youth</small></div></li>
+      <li><b>5:50</b><div>Appreciation · Vote of Thanks</div></li>
+      <li><b>5:57</b><div>Closing Prayer &amp; Benediction</div></li>
     </ul>
   </section>
 
@@ -168,7 +169,7 @@ footer b{color:#fff}
 
 <script>
 // ---------- countdown ----------
-const TARGET = new Date('2026-12-26T16:00:00Z'); // 4:00 PM Ghana (GMT) = red carpet opens
+const TARGET = new Date('2026-12-26T13:30:00Z'); // 1:30 PM Ghana (GMT) = Ma'seda Memories opens
 function tick() {
   let t = Math.max(0, TARGET - new Date());
   const d = Math.floor(t / 864e5); t -= d * 864e5;
@@ -227,7 +228,7 @@ async function makePass(name) {
   x.fillStyle = NAVY; x.fillText(name, 540, top + 320);
   x.fillStyle = GOLD; x.fillRect(440, top + 360, 200, 6);
   x.fillStyle = NAVY; x.font = '800 30px Inter';
-  const cols = [['DATE', 'Sat 26 Dec'], ['RED CARPET', '4:00 PM'], ['SERVICE', '5:30 PM']];
+  const cols = [['DATE', 'Sat 26 Dec'], ['MEMORIES', '1:30 PM'], ['SERVICE', '3:30 PM']];
   cols.forEach(([k, v], i) => { const cx = 250 + i * 290; x.fillStyle = BLUE; x.font = '800 22px Inter'; spaced(x, k, cx, top + 560, 5);
     x.fillStyle = NAVY; x.font = '800 38px Inter'; x.fillText(v, cx, top + 615); });
   x.fillStyle = NAVY; x.font = '700 30px Inter'; x.fillText('📍 MDCC Nuagua Church Premises', 540, top + 680); x.fillStyle = '#4A6396'; x.font = '600 22px Inter'; x.fillText('Dress code: blue, white or a touch of gold', 540, top + 725);
