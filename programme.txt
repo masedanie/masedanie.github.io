@@ -1,0 +1,23 @@
+# ===== MA'SEDA NIE 2026 · PROGRAMME =====
+# Edit the lines below, then tap "Commit changes". Everyone sees it in about 1 minute.
+# One line = one item:   time | item | small note (optional) | *   (* = highlight)
+# Lines starting with # are ignored.
+#
+# The three lines under the title:
+DATE: Saturday · 26 December 2026
+VENUE: MDCC Nungua Church Premises
+NOTE: Times are a guide and may change slightly on the day.
+#
+# The programme:
+1:30 | Ma’seda Memories | Red carpet photos · be seated by 3:15 | *
+3:30 | Opening Prayer
+3:35 | Praise & Worship
+3:55 | Welcome & Scripture Reading | Psalm 107 : 1 – 9
+4:05 | Choreography
+4:15 | Thanksgiving Ministrations · Part 1 | Songs of praise from our youth | *
+4:40 | Ma’seda Moments | Testimonies
+4:50 | The Word
+5:20 | Thanksgiving Offering
+5:35 | Thanksgiving Ministrations · Part 2 | Songs of worship from our youth | *
+5:50 | Appreciation · Vote of Thanks
+5:57 | Closing Prayer & Benediction
