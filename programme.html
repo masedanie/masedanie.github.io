@@ -113,7 +113,6 @@ body{font-family:Inter,'Segoe UI',Arial,sans-serif;color:var(--navy);background:
 </style>
 </head>
 <body>
-<div class="bar"><a href="./">← Event page</a><button onclick="print()">🖨 Print / Save as PDF</button></div>
 <div class="sheet">
   <div class="head">
     <div class="logos">
@@ -160,8 +159,18 @@ function loadLive(){
   fetch('programme.txt?t=' + Date.now(), {cache:'no-store'})
     .then(r => r.ok ? r.text() : Promise.reject()).then(render).catch(() => {});
 }
-loadLive();
-setInterval(loadLive, 60000);   // open pages refresh themselves every minute
+if (new URLSearchParams(location.search).has('print')) {
+  // Opened from edit.html: take the newest saved copy straight from GitHub, then print.
+  fetch('https://api.github.com/repos/masedanie/masedanie.github.io/contents/programme.txt?ref=main&t=' + Date.now(), {cache:'no-store'})
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(j => render(new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,'')), c => c.charCodeAt(0)))))
+    .catch(() => fetch('programme.txt?t=' + Date.now(), {cache:'no-store'}).then(r => r.text()).then(render))
+    .catch(() => {})
+    .finally(() => setTimeout(() => print(), 900));
+} else {
+  loadLive();
+  setInterval(loadLive, 60000);   // open pages refresh themselves every minute
+}
 </script>
 </body>
 </html>
